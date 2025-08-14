@@ -1,6 +1,6 @@
 from django.urls import path
-from . import views
+from .views import books
 
 urlpatterns = [
-    path('books/', views.books)
+    path("books/", books),   # NOTE: only the function view; no BookList import
 ]
